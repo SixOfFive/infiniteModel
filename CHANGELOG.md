@@ -4,7 +4,17 @@ A capability-level summary of how the engine came together. (The original repo t
 per-commit granularity in `server.py` / `client.py` `VERSION` tags; this public history starts from a
 single squashed commit, so the detail below is grouped by milestone rather than by commit.)
 
-## 2026-09-22 (latest) — feat: `#t2i-qwen21` — serve Qwen-Image-2.1 on the t2i path
+## 2026-10-09 (latest) — chore: pre-commit hook points at the relocated session notes
+
+### Changed (`hooks/pre-commit`)
+
+- **The secret-block message now says `../InfiniteModel-extras/im-session-notes/`.** The sibling
+  folders that hold material *about* this project but deliberately outside it (`im-session-notes`,
+  `im-git-admin`, `im-monitor`) were gathered under one `InfiniteModel-extras/` folder next to the
+  checkout, so the old `../im-session-notes/` pointer led nowhere. Message text only; the secret
+  patterns and the blocking logic are untouched.
+
+## 2026-09-22 — feat: `#t2i-qwen21` — serve Qwen-Image-2.1 on the t2i path
 
 ### Added (`worker_t2i.py`, `server.py`/`client.py` `VERSION`)
 

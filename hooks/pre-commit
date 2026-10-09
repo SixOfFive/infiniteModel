@@ -76,7 +76,7 @@ if [ "$hit" -eq 1 ]; then
   done
   echo "" >&2
   echo "Unstage it (git restore --staged <file>) and remove the literal, or --no-verify if it is" >&2
-  echo "a false positive. Session notes belong OUTSIDE the repo — see ../im-session-notes/." >&2
+  echo "a false positive. Session notes belong OUTSIDE the repo — see ../InfiniteModel-extras/im-session-notes/." >&2
   exit 1
 fi
 exit 0
